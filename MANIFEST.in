@@ -1,2 +1,2 @@
-include docs/gallery.png
-include scripts/build_catalog.py
+recursive-include docs *.html *.json *.css *.js *.png *.webp
+include scripts/build_catalog.py scripts/build_docs.py scripts/render_previews.py

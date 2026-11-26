@@ -358,6 +358,15 @@ class Gallery(QMainWindow):
             self.pages.hide()
         self.pages.setVisible(bool(entries))
 
+    def open_entry(self, slug):
+        """Select an entry from any gallery collection."""
+        for group in COLLECTIONS:
+            if any(entry.slug == slug for entry in components(slug, collection=group)):
+                self.collection.setCurrentText(group)
+                self._go(slug)
+                return
+        raise ValueError(f"Unknown gallery entry {slug!r}.")
+
     def _go(self, slug):
         self.search.clear()
         for i in range(self.listing.count()):
@@ -472,9 +481,11 @@ class Gallery(QMainWindow):
             self.event.setText("Clicked")
 
 
-def run():
+def run(slug=None):
     app = QApplication([])
     gallery = Gallery()
+    if slug:
+        gallery.open_entry(slug)
     gallery.show()
     gallery.raise_()
     gallery.activateWindow()

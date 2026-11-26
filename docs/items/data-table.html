@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data table | Lyra Qt</title><meta name="description" content="Searchable, sortable view. Pass an existing QAbstractItemModel or headers and rows.">
+<link rel="stylesheet" href="../library.css"><script src="../library.js" defer></script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="top"><a class="brand" href="../index.html"><span class="mark" aria-hidden="true">L</span>Lyra Qt</a>
+<nav aria-label="Main"><a href="../index.html">Library</a><a href="../start.html">Installation</a></nav>
+<a class="github" href="https://github.com/SangeethsivanSivakumar/lyra-qt">GitHub <span aria-hidden="true">↗</span></a>
+<button type="button" class="mode" hidden aria-label="Switch colour theme">Dark mode</button></div></header>
+<div class="detail-wrap"><aside><details open>
+<summary>Components</summary><nav aria-label="Components"><a href="accordion.html">Accordion</a><a href="alert.html">Alert</a><a href="alert-dialog.html">Alert dialog</a><a href="aspect-ratio.html">Aspect ratio</a><a href="attachment.html">Attachment</a><a href="avatar.html">Avatar</a><a href="badge.html">Badge</a><a href="breadcrumb.html">Breadcrumb</a><a href="bubble.html">Bubble</a><a href="button.html">Button</a><a href="button-group.html">Button group</a><a href="calendar.html">Calendar</a><a href="card.html">Card</a><a href="carousel.html">Carousel</a><a href="chart.html">Chart</a><a href="checkbox.html">Checkbox</a><a href="code-block.html">Code block</a><a href="collapsible.html">Collapsible</a><a href="combobox.html">Combobox</a><a href="command.html">Command</a><a href="context-menu.html">Context menu</a><a href="data-table.html" aria-current="page">Data table</a><a href="date-picker.html">Date picker</a><a href="dialog.html">Dialog</a><a href="direction.html">Direction</a><a href="drawer.html">Drawer</a><a href="dropdown-menu.html">Dropdown menu</a><a href="empty.html">Empty</a><a href="field.html">Field</a><a href="hover-card.html">Hover card</a><a href="input.html">Input</a><a href="input-group.html">Input group</a><a href="input-otp.html">Input OTP</a><a href="item.html">Item</a><a href="kbd.html">Kbd</a><a href="label.html">Label</a><a href="marker.html">Marker</a><a href="menubar.html">Menubar</a><a href="message.html">Message</a><a href="message-scroller.html">Message scroller</a><a href="native-select.html">Native select</a><a href="navigation-menu.html">Navigation menu</a><a href="pagination.html">Pagination</a><a href="popover.html">Popover</a><a href="progress.html">Progress</a><a href="questionnaire.html">Questionnaire</a><a href="radio-group.html">Radio group</a><a href="resizable.html">Resizable</a><a href="scroll-area.html">Scroll area</a><a href="select.html">Select</a><a href="separator.html">Separator</a><a href="sheet.html">Sheet</a><a href="sidebar.html">Sidebar</a><a href="skeleton.html">Skeleton</a><a href="slider.html">Slider</a><a href="spinner.html">Spinner</a><a href="switch.html">Switch</a><a href="table.html">Table</a><a href="tabs.html">Tabs</a><a href="textarea.html">Textarea</a><a href="toast.html">Toast</a><a href="toggle.html">Toggle</a><a href="toggle-group.html">Toggle group</a><a href="tooltip.html">Tooltip</a><a href="trace.html">Trace</a><a href="typography.html">Typography</a></nav></details></aside>
+<main id="main" class="detail"><div class="crumb"><a href="../index.html">Library</a> / <a href="../index.html?collection=Components">Components</a></div>
+<h1>Data table</h1><p class="lede">Searchable, sortable view. Pass an existing QAbstractItemModel or headers and rows.</p>
+<figure class="preview"><a class="zoom" href="../previews/light/data-table.webp" aria-label="Open full-size Data table preview"><picture><source media="(prefers-color-scheme: dark)" srcset="../previews/dark/data-table.webp">
+<img fetchpriority="high" decoding="async" src="../previews/light/data-table.webp" alt="Data table rendered in PySide6"></picture></a></figure>
+<h2>Add to your app</h2><div class="code"><div class="code-head"><span>Terminal</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>lyra-qt add data-table</code></pre></div>
+<p>New to Lyra Qt? <a href="../start.html">Install the CLI</a> in your Python environment first.</p>
+<h2>Python example</h2><div class="code"><div class="code-head"><span>app.py</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>from PySide6.QtWidgets import QApplication, QVBoxLayout, QWidget
+from ui import apply_theme, create
+
+app = QApplication([])
+window = QWidget()
+window.setWindowTitle(&#x27;Data table&#x27;)
+layout = QVBoxLayout(window)
+apply_theme(window, &quot;light&quot;)
+
+window.resize(620, 340)
+widget = create(
+    &#x27;data-table&#x27;,
+    headers=[&#x27;Register&#x27;, &#x27;Owner&#x27;, &#x27;Entries&#x27;],
+    rows=[[&#x27;Payroll&#x27;, &#x27;Accounts&#x27;, 24],
+     [&#x27;Orders&#x27;, &#x27;Operations&#x27;, 18],
+     [&#x27;Canteen&#x27;, &#x27;Purchasing&#x27;, 11],
+     [&#x27;Dispatch&#x27;, &#x27;Logistics&#x27;, 8]],
+    parent=window,
+)
+layout.addWidget(widget)
+window.show()
+app.exec()</code></pre></div>
+<h2>Factory arguments</h2><div class="code"><div class="code-head">QFrame</div><pre><code>(headers=(), rows=(), model=None)</code></pre></div>
+<dl><dt>Editable source</dt><dd><a href="https://github.com/SangeethsivanSivakumar/lyra-qt/blob/v0.5.0/src/shadcn_qt/data.py#L109">ui/data.py · data_table</a></dd>
+<dt>Design reference</dt><dd><a href="https://ui.shadcn.com/docs/components/base/data-table">shadcn/ui ↗</a></dd></dl>
+<h2>Try in the native gallery</h2><div class="code"><div class="code-head"><span>Terminal</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>lyra-qt gallery data-table</code></pre></div></main></div>
+<footer><span>Lyra Qt</span><span>Native Python adaptation of <a href="https://ui.shadcn.com/">shadcn/ui</a></span>
+<a href="https://github.com/SangeethsivanSivakumar/lyra-qt/blob/v0.5.0/THIRD_PARTY.md">Credits and licences</a></footer>
+</body></html>

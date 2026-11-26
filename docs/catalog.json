@@ -1,0 +1,2403 @@
+{
+  "release": "0.5.0",
+  "items": [
+    {
+      "slug": "accordion",
+      "category": "Layout",
+      "description": "Single-expanded accordion. Supply (heading, widget or text) pairs.",
+      "signature": "(sections=())",
+      "qt_type": "Accordion",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/accordion",
+      "example": {
+        "sections": [
+          [
+            "When are statements issued?",
+            "Statements are available on the first working day of each month."
+          ],
+          [
+            "Which file formats are available?",
+            "Download a PDF for printing or a CSV for your records."
+          ],
+          [
+            "Where can I find past statements?",
+            "Open the register and select a previous month."
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/accordion.html"
+    },
+    {
+      "slug": "alert",
+      "category": "Feedback",
+      "description": "Inline status with an icon, description and optional action.",
+      "signature": "(title='', body='', variant='default', action=None)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/alert",
+      "example": {
+        "title": "Approval required",
+        "body": "Two payments are waiting for a second review."
+      },
+      "collection": "Components",
+      "page": "items/alert.html"
+    },
+    {
+      "slug": "alert-dialog",
+      "category": "Overlays",
+      "description": "Confirmation dialog. Run the requested action on accepted.",
+      "signature": "(title='Confirm', body='', confirm='Continue')",
+      "qt_type": "SurfaceDialog",
+      "presentation": "dialog",
+      "source_url": "https://ui.shadcn.com/docs/components/base/alert-dialog",
+      "example": {
+        "title": "Archive this statement?",
+        "body": "The November statement will move to the archive. You can restore it from the register.",
+        "confirm": "Archive"
+      },
+      "collection": "Components",
+      "page": "items/alert-dialog.html"
+    },
+    {
+      "slug": "aspect-ratio",
+      "category": "Layout",
+      "description": "Keep a child centered inside a fixed aspect ratio as its container resizes.",
+      "signature": "(ratio=1.7777777777777777, child='')",
+      "qt_type": "AspectFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/aspect-ratio",
+      "example": {
+        "ratio": 1.777778,
+        "child": "16 : 9"
+      },
+      "collection": "Components",
+      "page": "items/aspect-ratio.html"
+    },
+    {
+      "slug": "attachment",
+      "category": "Conversation",
+      "description": "File row with open_button.clicked and optional upload progress.",
+      "signature": "(filename='', detail='', percent=None, action=None)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/attachment",
+      "example": {
+        "filename": "payroll-register.pdf",
+        "detail": "PDF document · 128 KB"
+      },
+      "collection": "Components",
+      "page": "items/attachment.html"
+    },
+    {
+      "slug": "avatar",
+      "category": "Display",
+      "description": "Circular profile image with an initials fallback.",
+      "signature": "(name='', image_path=None, size=32)",
+      "qt_type": "QLabel",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/avatar",
+      "example": {
+        "name": "Alex Kim"
+      },
+      "collection": "Components",
+      "page": "items/avatar.html"
+    },
+    {
+      "slug": "badge",
+      "category": "Text",
+      "description": "Compact status badge. Choose default, secondary, outline, destructive, ghost or link.",
+      "signature": "(text='', variant='default')",
+      "qt_type": "QLabel",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/badge",
+      "example": {
+        "text": "Approved"
+      },
+      "collection": "Components",
+      "page": "items/badge.html"
+    },
+    {
+      "slug": "breadcrumb",
+      "category": "Navigation",
+      "description": "Breadcrumb trail. Connect a preceding crumb via buttons[index].clicked.",
+      "signature": "(items=())",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/breadcrumb",
+      "example": {
+        "items": [
+          "Workspace",
+          "Statements",
+          "November"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/breadcrumb.html"
+    },
+    {
+      "slug": "bubble",
+      "category": "Conversation",
+      "description": "Message bubble with default, secondary, muted, outline or ghost treatment.",
+      "signature": "(text='', variant='default')",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/bubble",
+      "example": {
+        "text": "The revised register is ready to review."
+      },
+      "collection": "Components",
+      "page": "items/bubble.html"
+    },
+    {
+      "slug": "button",
+      "category": "Actions",
+      "description": "Trigger an action. Connect clicked to your handler.",
+      "signature": "(text='Button', variant='default', size='default')",
+      "qt_type": "QPushButton",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/button",
+      "example": {
+        "text": "Save",
+        "variant": "default"
+      },
+      "collection": "Components",
+      "page": "items/button.html"
+    },
+    {
+      "slug": "button-group",
+      "category": "Actions",
+      "description": "Place adjacent action buttons in one row. Pass buttons to keep their signals.",
+      "signature": "(items=())",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/button-group",
+      "example": {
+        "items": [
+          "Save",
+          "Cancel"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/button-group.html"
+    },
+    {
+      "slug": "calendar",
+      "category": "Forms",
+      "description": "Interactive month calendar. Read selectedDate() or connect selectionChanged.",
+      "signature": "()",
+      "qt_type": "MonthCalendar",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/calendar",
+      "example": {},
+      "collection": "Components",
+      "page": "items/calendar.html"
+    },
+    {
+      "slug": "card",
+      "category": "Display",
+      "description": "Group a heading, description and content. Supply an action or a separated footer.",
+      "signature": "(title='', body='', action=None, description='', footer=None)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/card",
+      "example": {
+        "title": "Payroll review",
+        "description": "November 2026",
+        "body": "24 employees are included in this pay run.",
+        "footer": "Prepared by Accounts"
+      },
+      "collection": "Components",
+      "page": "items/card.html"
+    },
+    {
+      "slug": "carousel",
+      "category": "Navigation",
+      "description": "Paged content with previous and next controls.",
+      "signature": "(pages=())",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/carousel",
+      "example": {
+        "pages": [
+          "January statement",
+          "February statement",
+          "March statement"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/carousel.html"
+    },
+    {
+      "slug": "chart",
+      "category": "Data",
+      "description": "Grouped bar chart. Supply category labels and a mapping of series names to numbers.",
+      "signature": "(categories=(), series=None, title='')",
+      "qt_type": "BarChartView",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/chart",
+      "example": {
+        "categories": [
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov"
+        ],
+        "series": {
+          "Received": [
+            24,
+            38,
+            31,
+            44,
+            40,
+            52
+          ],
+          "Dispatched": [
+            20,
+            30,
+            28,
+            35,
+            33,
+            48
+          ]
+        },
+        "title": "Monthly orders"
+      },
+      "collection": "Components",
+      "page": "items/chart.html"
+    },
+    {
+      "slug": "checkbox",
+      "category": "Forms",
+      "description": "Checkbox with a boolean toggled signal.",
+      "signature": "(text='', checked=False)",
+      "qt_type": "QCheckBox",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/checkbox",
+      "example": {
+        "text": "Include archived"
+      },
+      "collection": "Components",
+      "page": "items/checkbox.html"
+    },
+    {
+      "slug": "code-block",
+      "category": "Display",
+      "description": "Selectable, scrollable code panel with a language label and copy feedback.",
+      "signature": "(code='', language='')",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/code-block",
+      "example": {
+        "code": "from PySide6.QtWidgets import QLineEdit\n\nreference = QLineEdit()\nreference.setPlaceholderText(\"Project reference\")",
+        "language": "Python"
+      },
+      "collection": "Components",
+      "page": "items/code-block.html"
+    },
+    {
+      "slug": "collapsible",
+      "category": "Layout",
+      "description": "Disclosure button with a content widget. Control via trigger.setChecked().",
+      "signature": "(title='', body='', expanded=False)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/collapsible",
+      "example": {
+        "title": "Payment terms",
+        "body": "Invoices are due within 30 days of the issue date.",
+        "expanded": true
+      },
+      "collection": "Components",
+      "page": "items/collapsible.html"
+    },
+    {
+      "slug": "combobox",
+      "category": "Forms",
+      "description": "Editable dropdown with case-insensitive substring completion.",
+      "signature": "(items=(), current=None)",
+      "qt_type": "QComboBox",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/combobox",
+      "example": {
+        "items": [
+          "Accounts",
+          "Canteen",
+          "Payroll"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/combobox.html"
+    },
+    {
+      "slug": "command",
+      "category": "Actions",
+      "description": "Filter actions with the keyboard. Connect activated(str).",
+      "signature": "(items=())",
+      "qt_type": "Command",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/command",
+      "example": {
+        "items": [
+          "Open register",
+          "Export report",
+          "Refresh"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/command.html"
+    },
+    {
+      "slug": "context-menu",
+      "category": "Actions",
+      "description": "Attach a context menu to content. Connect contextMenu.triggered.",
+      "signature": "(child='', items=())",
+      "qt_type": "QLabel",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/context-menu",
+      "example": {
+        "child": "Right-click for actions",
+        "items": [
+          "Copy",
+          "Rename"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/context-menu.html"
+    },
+    {
+      "slug": "data-table",
+      "category": "Data",
+      "description": "Searchable, sortable view. Pass an existing QAbstractItemModel or headers and rows.",
+      "signature": "(headers=(), rows=(), model=None)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/data-table",
+      "example": {
+        "headers": [
+          "Register",
+          "Owner",
+          "Entries"
+        ],
+        "rows": [
+          [
+            "Payroll",
+            "Accounts",
+            24
+          ],
+          [
+            "Orders",
+            "Operations",
+            18
+          ],
+          [
+            "Canteen",
+            "Purchasing",
+            11
+          ],
+          [
+            "Dispatch",
+            "Logistics",
+            8
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/data-table.html"
+    },
+    {
+      "slug": "date-picker",
+      "category": "Forms",
+      "description": "Editable date with popup calendar. Accept a QDate or an ISO date string.",
+      "signature": "(value=None)",
+      "qt_type": "QDateEdit",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/date-picker",
+      "example": {},
+      "collection": "Components",
+      "page": "items/date-picker.html"
+    },
+    {
+      "slug": "dialog",
+      "category": "Overlays",
+      "description": "Native dialog. Use open(), accepted, rejected and finished(int).",
+      "signature": "(title='Details', body='')",
+      "qt_type": "SurfaceDialog",
+      "presentation": "dialog",
+      "source_url": "https://ui.shadcn.com/docs/components/base/dialog",
+      "example": {
+        "title": "Statement details",
+        "body": "November statement · 24 payments\nReference 0247"
+      },
+      "collection": "Components",
+      "page": "items/dialog.html"
+    },
+    {
+      "slug": "direction",
+      "category": "Layout",
+      "description": "Set the layout direction of a widget subtree.",
+      "signature": "(child='', rtl=False)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/direction",
+      "example": {
+        "child": "رقم الفاتورة  ٠٠٢٤",
+        "rtl": true
+      },
+      "collection": "Components",
+      "page": "items/direction.html"
+    },
+    {
+      "slug": "drawer",
+      "category": "Overlays",
+      "description": "Bottom-edge dialog anchored to its owner window. Open with open().",
+      "signature": "(title='Details', body='', details=())",
+      "qt_type": "SurfaceDialog",
+      "presentation": "dialog",
+      "source_url": "https://ui.shadcn.com/docs/components/base/drawer",
+      "example": {
+        "title": "Payment summary",
+        "body": "November payroll",
+        "details": [
+          [
+            "Ready for review",
+            "24 payments"
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/drawer.html"
+    },
+    {
+      "slug": "dropdown-menu",
+      "category": "Actions",
+      "description": "Button with an action menu. Connect menu().triggered.",
+      "signature": "(title='Actions', items=())",
+      "qt_type": "DropdownMenuButton",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/dropdown-menu",
+      "example": {
+        "title": "Actions",
+        "items": [
+          "Rename",
+          "Archive"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/dropdown-menu.html"
+    },
+    {
+      "slug": "empty",
+      "category": "Display",
+      "description": "Empty state with an inset icon, centered copy and optional action.",
+      "signature": "(title='', body='', action=None)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/empty",
+      "example": {
+        "title": "No payments yet",
+        "body": "Posted payments will appear in this register."
+      },
+      "collection": "Components",
+      "page": "items/empty.html"
+    },
+    {
+      "slug": "field",
+      "category": "Forms",
+      "description": "Associate a label and optional help text with a child input.",
+      "signature": "(title='', editor=None, description='')",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/field",
+      "example": {
+        "title": "Employee name",
+        "description": "As recorded on payroll."
+      },
+      "collection": "Components",
+      "page": "items/field.html"
+    },
+    {
+      "slug": "hover-card",
+      "category": "Overlays",
+      "description": "Open a content card on hover, click or keyboard activation.",
+      "signature": "(title='Details', body='')",
+      "qt_type": "PopoverButton",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/hover-card",
+      "example": {
+        "title": "Accounts team",
+        "body": "Accounts team\nManages payroll, statements and reconciliation."
+      },
+      "collection": "Components",
+      "page": "items/hover-card.html"
+    },
+    {
+      "slug": "input",
+      "category": "Forms",
+      "description": "Single-line text editor. Read text() or connect textChanged.",
+      "signature": "(text='', placeholder='')",
+      "qt_type": "QLineEdit",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/input",
+      "example": {
+        "placeholder": "Employee name"
+      },
+      "collection": "Components",
+      "page": "items/input.html"
+    },
+    {
+      "slug": "input-group",
+      "category": "Forms",
+      "description": "Text editor with adjacent units or actions. Access editor via widget.editor.",
+      "signature": "(prefix='', suffix='', placeholder='')",
+      "qt_type": "_InputGroup",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/input-group",
+      "example": {
+        "prefix": "₹",
+        "suffix": "INR",
+        "placeholder": "Amount"
+      },
+      "collection": "Components",
+      "page": "items/input-group.html"
+    },
+    {
+      "slug": "input-otp",
+      "category": "Forms",
+      "description": "Segmented digit input. Paste a code or use arrows, selection and backspace.",
+      "signature": "(length=6)",
+      "qt_type": "OtpEdit",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/input-otp",
+      "example": {
+        "length": 6
+      },
+      "collection": "Components",
+      "page": "items/input-otp.html"
+    },
+    {
+      "slug": "item",
+      "category": "Display",
+      "description": "Content row with optional leading media and trailing action.",
+      "signature": "(title='', description='', action=None, media=None, variant='default')",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/item",
+      "example": {
+        "title": "Canteen order",
+        "description": "Ready for collection",
+        "variant": "outline"
+      },
+      "collection": "Components",
+      "page": "items/item.html"
+    },
+    {
+      "slug": "kbd",
+      "category": "Text",
+      "description": "Display the key or chord for a keyboard shortcut.",
+      "signature": "(text='')",
+      "qt_type": "QLabel",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/kbd",
+      "example": {
+        "text": "Ctrl + S"
+      },
+      "collection": "Components",
+      "page": "items/kbd.html"
+    },
+    {
+      "slug": "label",
+      "category": "Text",
+      "description": "Label a control. Set buddy to move focus with a mnemonic.",
+      "signature": "(text='', buddy=None)",
+      "qt_type": "QLabel",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/label",
+      "example": {
+        "text": "Payment reference"
+      },
+      "collection": "Components",
+      "page": "items/label.html"
+    },
+    {
+      "slug": "marker",
+      "category": "Conversation",
+      "description": "Conversation separator with a centered date or status.",
+      "signature": "(text='')",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/marker",
+      "example": {
+        "text": "Today"
+      },
+      "collection": "Components",
+      "page": "items/marker.html"
+    },
+    {
+      "slug": "menubar",
+      "category": "Navigation",
+      "description": "Menu bar with (title, action names) pairs. Connect triggered(QAction).",
+      "signature": "(menus=())",
+      "qt_type": "QMenuBar",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/menubar",
+      "example": {
+        "menus": [
+          [
+            "File",
+            [
+              "Open",
+              "Save"
+            ]
+          ],
+          [
+            "View",
+            [
+              "Refresh"
+            ]
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/menubar.html"
+    },
+    {
+      "slug": "message",
+      "category": "Conversation",
+      "description": "Compose an avatar, author, aligned bubble and optional timestamp.",
+      "signature": "(author='', body='', outgoing=False, timestamp='')",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/message",
+      "example": {
+        "author": "Alex Kim",
+        "body": "The November payroll register is ready.",
+        "timestamp": "10:42"
+      },
+      "collection": "Components",
+      "page": "items/message.html"
+    },
+    {
+      "slug": "message-scroller",
+      "category": "Conversation",
+      "description": "Append widgets or messages. Follow the latest message while pinned to the bottom.",
+      "signature": "(items=())",
+      "qt_type": "MessageScroller",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/message-scroller",
+      "example": {
+        "items": [
+          {
+            "author": "Me",
+            "body": "Are the November statements ready?",
+            "outgoing": true
+          },
+          {
+            "author": "Accounts",
+            "body": "Yes. The signed copies are in the register."
+          }
+        ]
+      },
+      "collection": "Components",
+      "page": "items/message-scroller.html"
+    },
+    {
+      "slug": "native-select",
+      "category": "Forms",
+      "description": "Use Qt's standard noneditable combo box for selection.",
+      "signature": "(items=(), current=None)",
+      "qt_type": "QComboBox",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/native-select",
+      "example": {
+        "items": [
+          "Day",
+          "Night"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/native-select.html"
+    },
+    {
+      "slug": "navigation-menu",
+      "category": "Navigation",
+      "description": "Horizontal navigation with nested destinations and triggered(QAction).",
+      "signature": "(menus=())",
+      "qt_type": "NavigationMenu",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/navigation-menu",
+      "example": {
+        "menus": [
+          [
+            "Registers",
+            [
+              "Payroll",
+              "Orders"
+            ]
+          ],
+          [
+            "Reports",
+            [
+              "Monthly"
+            ]
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/navigation-menu.html"
+    },
+    {
+      "slug": "pagination",
+      "category": "Navigation",
+      "description": "Zero-based pagination. Connect indexChanged(int) to load the selected page.",
+      "signature": "(count=1, index=0)",
+      "qt_type": "Pager",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/pagination",
+      "example": {
+        "count": 5,
+        "index": 1
+      },
+      "collection": "Components",
+      "page": "items/pagination.html"
+    },
+    {
+      "slug": "popover",
+      "category": "Overlays",
+      "description": "Button opening anchored, dismissible custom content.",
+      "signature": "(title='Open', body='')",
+      "qt_type": "PopoverButton",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/popover",
+      "example": {
+        "title": "Payment details",
+        "body": "Payment received\nReference 0247 · Bank transfer"
+      },
+      "collection": "Components",
+      "page": "items/popover.html"
+    },
+    {
+      "slug": "progress",
+      "category": "Feedback",
+      "description": "Determinate progress indicator updated with setValue().",
+      "signature": "(minimum=0, maximum=100, value=0)",
+      "qt_type": "QProgressBar",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/progress",
+      "example": {
+        "value": 65
+      },
+      "collection": "Components",
+      "page": "items/progress.html"
+    },
+    {
+      "slug": "questionnaire",
+      "category": "Forms",
+      "description": "Multi-step text, single- or multiple-choice form. Connect submitted(dict).",
+      "signature": "(questions=())",
+      "qt_type": "Questionnaire",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/questionnaire",
+      "example": {
+        "questions": [
+          {
+            "id": "shift",
+            "title": "Choose a shift",
+            "type": "single",
+            "options": [
+              "Day",
+              "Night"
+            ]
+          },
+          {
+            "id": "note",
+            "title": "Any notes?",
+            "optional": true
+          }
+        ]
+      },
+      "collection": "Components",
+      "page": "items/questionnaire.html"
+    },
+    {
+      "slug": "radio-group",
+      "category": "Forms",
+      "description": "Exclusive choices. Connect group.buttonClicked or read group.checkedButton().",
+      "signature": "(items=(), current=None)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/radio-group",
+      "example": {
+        "items": [
+          "Daily",
+          "Weekly"
+        ],
+        "current": "Daily"
+      },
+      "collection": "Components",
+      "page": "items/radio-group.html"
+    },
+    {
+      "slug": "resizable",
+      "category": "Layout",
+      "description": "Draggable split panes. Read sizes() or connect splitterMoved.",
+      "signature": "(items=(), vertical=False)",
+      "qt_type": "Splitter",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/resizable",
+      "example": {
+        "items": [
+          "Register",
+          "Preview"
+        ]
+      },
+      "collection": "Components",
+      "page": "items/resizable.html"
+    },
+    {
+      "slug": "scroll-area",
+      "category": "Layout",
+      "description": "Scrollable viewport that resizes its child.",
+      "signature": "(child='')",
+      "qt_type": "QScrollArea",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/scroll-area",
+      "example": {
+        "child": "January statements\n\nFebruary statements\n\nMarch statements\n\nApril statements\n\nMay statements\n\nJune statements\n\nJuly statements\n\nAugust statements\n\nSeptember statements\n\nOctober statements\n\nNovember statements\n\nDecember statements"
+      },
+      "collection": "Components",
+      "page": "items/scroll-area.html"
+    },
+    {
+      "slug": "select",
+      "category": "Forms",
+      "description": "Single-choice dropdown. Connect currentTextChanged.",
+      "signature": "(items=(), current=None)",
+      "qt_type": "QComboBox",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/select",
+      "example": {
+        "items": [
+          "Open",
+          "Paid",
+          "Void"
+        ],
+        "current": "Paid"
+      },
+      "collection": "Components",
+      "page": "items/select.html"
+    },
+    {
+      "slug": "separator",
+      "category": "Layout",
+      "description": "A one-pixel rule that follows the available width or height.",
+      "signature": "(vertical=False)",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/separator",
+      "example": {},
+      "collection": "Components",
+      "page": "items/separator.html"
+    },
+    {
+      "slug": "sheet",
+      "category": "Overlays",
+      "description": "Right-edge dialog anchored to its owner window. Open with open().",
+      "signature": "(title='Details', body='', details=())",
+      "qt_type": "SurfaceDialog",
+      "presentation": "dialog",
+      "source_url": "https://ui.shadcn.com/docs/components/base/sheet",
+      "example": {
+        "title": "Statement details",
+        "body": "November 2026",
+        "details": [
+          [
+            "Register",
+            "Payroll"
+          ],
+          [
+            "Payments",
+            "24"
+          ],
+          [
+            "Status",
+            "Approved"
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/sheet.html"
+    },
+    {
+      "slug": "sidebar",
+      "category": "Navigation",
+      "description": "Vertical destinations with optional icons and a collapsible header. Connect currentRowChanged.",
+      "signature": "(items=(), icons=(), title='')",
+      "qt_type": "Sidebar",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/sidebar",
+      "example": {
+        "items": [
+          "Overview",
+          "Transactions",
+          "Statements",
+          "Settings"
+        ],
+        "icons": [
+          "squares-four",
+          "receipt",
+          "file-text",
+          "gear-six"
+        ],
+        "title": "Workspace"
+      },
+      "collection": "Components",
+      "page": "items/sidebar.html"
+    },
+    {
+      "slug": "skeleton",
+      "category": "Feedback",
+      "description": "Animated placeholder for loading content.",
+      "signature": "(width=160, height=16)",
+      "qt_type": "Skeleton",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/skeleton",
+      "example": {
+        "width": 180,
+        "height": 14
+      },
+      "collection": "Components",
+      "page": "items/skeleton.html"
+    },
+    {
+      "slug": "slider",
+      "category": "Forms",
+      "description": "Horizontal slider. Connect valueChanged(int).",
+      "signature": "(minimum=0, maximum=100, value=0)",
+      "qt_type": "QSlider",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/slider",
+      "example": {
+        "value": 35
+      },
+      "collection": "Components",
+      "page": "items/slider.html"
+    },
+    {
+      "slug": "spinner",
+      "category": "Feedback",
+      "description": "Indeterminate rotating Phosphor indicator.",
+      "signature": "()",
+      "qt_type": "Spinner",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/spinner",
+      "example": {},
+      "collection": "Components",
+      "page": "items/spinner.html"
+    },
+    {
+      "slug": "switch",
+      "category": "Forms",
+      "description": "Two-state switch with QCheckBox keyboard behavior and toggled(bool).",
+      "signature": "(text='', checked=False)",
+      "qt_type": "Switch",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/switch",
+      "example": {
+        "text": "Enable reminders",
+        "checked": true
+      },
+      "collection": "Components",
+      "page": "items/switch.html"
+    },
+    {
+      "slug": "table",
+      "category": "Data",
+      "description": "Read-only table. Use setItem() to update individual cells.",
+      "signature": "(headers=(), rows=())",
+      "qt_type": "QTableWidget",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/table",
+      "example": {
+        "headers": [
+          "Register",
+          "Owner",
+          "Entries"
+        ],
+        "rows": [
+          [
+            "Payroll",
+            "Accounts",
+            24
+          ],
+          [
+            "Orders",
+            "Operations",
+            18
+          ],
+          [
+            "Canteen",
+            "Purchasing",
+            11
+          ],
+          [
+            "Dispatch",
+            "Logistics",
+            8
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/table.html"
+    },
+    {
+      "slug": "tabs",
+      "category": "Navigation",
+      "description": "Tabbed pages with currentChanged(int). Pass (title, widget or text) pairs.",
+      "signature": "(pages=())",
+      "qt_type": "QTabWidget",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/tabs",
+      "example": {
+        "pages": [
+          [
+            "Overview",
+            "November statement\n\n24 recorded payments"
+          ],
+          [
+            "Activity",
+            "Statement approved\n\n26 November, 09:45"
+          ],
+          [
+            "Files",
+            "november-statement.pdf"
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/tabs.html"
+    },
+    {
+      "slug": "textarea",
+      "category": "Forms",
+      "description": "Multiline plain text editor with textChanged and toPlainText().",
+      "signature": "(text='', placeholder='')",
+      "qt_type": "QPlainTextEdit",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/textarea",
+      "example": {
+        "placeholder": "Enter notes"
+      },
+      "collection": "Components",
+      "page": "items/textarea.html"
+    },
+    {
+      "slug": "toast",
+      "category": "Feedback",
+      "description": "Transient non-focus-stealing notification. Display with show().",
+      "signature": "(text='', duration_ms=3000)",
+      "qt_type": "Toast",
+      "presentation": "toast",
+      "source_url": "https://ui.shadcn.com/docs/components/base/toast",
+      "example": {
+        "text": "Changes saved",
+        "duration_ms": 3000
+      },
+      "collection": "Components",
+      "page": "items/toast.html"
+    },
+    {
+      "slug": "toggle",
+      "category": "Actions",
+      "description": "Checkable push button. Connect toggled(bool).",
+      "signature": "(text='', checked=False, variant='default')",
+      "qt_type": "QPushButton",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/toggle",
+      "example": {
+        "text": "Pin",
+        "checked": true
+      },
+      "collection": "Components",
+      "page": "items/toggle.html"
+    },
+    {
+      "slug": "toggle-group",
+      "category": "Actions",
+      "description": "Grouped toggle buttons. Observe group.buttonToggled(button, checked).",
+      "signature": "(items=(), exclusive=False, variant='default')",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/toggle-group",
+      "example": {
+        "items": [
+          "Day",
+          "Week",
+          "Month"
+        ],
+        "exclusive": true
+      },
+      "collection": "Components",
+      "page": "items/toggle-group.html"
+    },
+    {
+      "slug": "tooltip",
+      "category": "Overlays",
+      "description": "Attach an anchored tooltip to a widget or create a keyboard-accessible trigger.",
+      "signature": "(child='', text='')",
+      "qt_type": "QPushButton",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/tooltip",
+      "example": {
+        "child": "Reference number",
+        "text": "Shown on the payment receipt"
+      },
+      "collection": "Components",
+      "page": "items/tooltip.html"
+    },
+    {
+      "slug": "trace",
+      "category": "Conversation",
+      "description": "Expandable timeline. Supply (step title, detail widget or text) pairs.",
+      "signature": "(steps=())",
+      "qt_type": "QFrame",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/trace",
+      "example": {
+        "steps": [
+          [
+            "Read payment register",
+            "24 entries found for November."
+          ],
+          [
+            "Reconcile payments",
+            "All entries match the statement."
+          ],
+          [
+            "Generate summary",
+            "Monthly summary is ready."
+          ]
+        ]
+      },
+      "collection": "Components",
+      "page": "items/trace.html"
+    },
+    {
+      "slug": "typography",
+      "category": "Text",
+      "description": "Set the type hierarchy with heading, subheading, lead, body, muted or small text.",
+      "signature": "(text='', style='body')",
+      "qt_type": "QLabel",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/docs/components/base/typography",
+      "example": {
+        "text": "Payment summary",
+        "style": "heading"
+      },
+      "collection": "Components",
+      "page": "items/typography.html"
+    },
+    {
+      "slug": "dashboard-01",
+      "category": "Dashboard",
+      "description": "Dashboard with metric cards, visitor trends and a document outline.",
+      "signature": "(*, rows=None, traffic=None)",
+      "qt_type": "Dashboard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/dashboard-01",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/dashboard-01.html"
+    },
+    {
+      "slug": "login-01",
+      "category": "Login",
+      "description": "Sign in with a single-column form.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/login-01",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/login-01.html"
+    },
+    {
+      "slug": "login-02",
+      "category": "Login",
+      "description": "Sign in with a split cover layout.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/login-02",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/login-02.html"
+    },
+    {
+      "slug": "login-03",
+      "category": "Login",
+      "description": "Sign in with a centered card.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/login-03",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/login-03.html"
+    },
+    {
+      "slug": "login-04",
+      "category": "Login",
+      "description": "Sign in with a form and image card.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/login-04",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/login-04.html"
+    },
+    {
+      "slug": "login-05",
+      "category": "Login",
+      "description": "Sign in with a email-only form.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/login-05",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/login-05.html"
+    },
+    {
+      "slug": "sidebar-01",
+      "category": "Sidebar",
+      "description": "Grouped documentation navigation with search and version selection.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-01",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-01.html"
+    },
+    {
+      "slug": "sidebar-02",
+      "category": "Sidebar",
+      "description": "Collapsible documentation groups with version selection.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-02",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-02.html"
+    },
+    {
+      "slug": "sidebar-03",
+      "category": "Sidebar",
+      "description": "Documentation links nested beneath their parent pages.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-03",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-03.html"
+    },
+    {
+      "slug": "sidebar-04",
+      "category": "Sidebar",
+      "description": "Floating sidebar with nested documentation links.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-04",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-04.html"
+    },
+    {
+      "slug": "sidebar-05",
+      "category": "Sidebar",
+      "description": "Searchable navigation with collapsible submenus.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-05",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-05.html"
+    },
+    {
+      "slug": "sidebar-06",
+      "category": "Sidebar",
+      "description": "Documentation navigation with popup submenus.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-06",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-06.html"
+    },
+    {
+      "slug": "sidebar-07",
+      "category": "Sidebar",
+      "description": "Workspace navigation that collapses to an icon rail.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-07",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-07.html"
+    },
+    {
+      "slug": "sidebar-08",
+      "category": "Sidebar",
+      "description": "Inset workspace with projects and secondary navigation.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-08",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-08.html"
+    },
+    {
+      "slug": "sidebar-09",
+      "category": "Sidebar",
+      "description": "Nested mail navigation, message list and reading pane.",
+      "signature": "(*, content=None)",
+      "qt_type": "MailBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-09",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-09.html"
+    },
+    {
+      "slug": "sidebar-10",
+      "category": "Sidebar",
+      "description": "Workspace navigation with a page actions popover.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-10",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-10.html"
+    },
+    {
+      "slug": "sidebar-11",
+      "category": "Sidebar",
+      "description": "Collapsible file tree and changed files.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-11",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-11.html"
+    },
+    {
+      "slug": "sidebar-12",
+      "category": "Sidebar",
+      "description": "Month calendar with selectable calendar groups.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-12",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-12.html"
+    },
+    {
+      "slug": "sidebar-13",
+      "category": "Sidebar",
+      "description": "Settings dialog with sidebar navigation.",
+      "signature": "(*, content=None)",
+      "qt_type": "SettingsBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-13",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-13.html"
+    },
+    {
+      "slug": "sidebar-14",
+      "category": "Sidebar",
+      "description": "Right-hand documentation sidebar.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-14",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-14.html"
+    },
+    {
+      "slug": "sidebar-15",
+      "category": "Sidebar",
+      "description": "Workspace navigation and a secondary calendar sidebar.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-15",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-15.html"
+    },
+    {
+      "slug": "sidebar-16",
+      "category": "Sidebar",
+      "description": "Sidebar below a persistent site header.",
+      "signature": "(*, content=None)",
+      "qt_type": "SidebarBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/sidebar-16",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/sidebar-16.html"
+    },
+    {
+      "slug": "signup-01",
+      "category": "Signup",
+      "description": "Create an account with a single-column form.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/signup-01",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/signup-01.html"
+    },
+    {
+      "slug": "signup-02",
+      "category": "Signup",
+      "description": "Create an account with a split cover layout.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/signup-02",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/signup-02.html"
+    },
+    {
+      "slug": "signup-03",
+      "category": "Signup",
+      "description": "Create an account with a centered card.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/signup-03",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/signup-03.html"
+    },
+    {
+      "slug": "signup-04",
+      "category": "Signup",
+      "description": "Create an account with a form and image card.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/signup-04",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/signup-04.html"
+    },
+    {
+      "slug": "signup-05",
+      "category": "Signup",
+      "description": "Create an account with a email-only form.",
+      "signature": "(*, brand='Acme Inc.', cover=None)",
+      "qt_type": "AuthBlock",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/signup-05",
+      "example": {},
+      "collection": "Blocks",
+      "page": "items/signup-05.html"
+    },
+    {
+      "slug": "chart-area-axes",
+      "category": "Area",
+      "description": "An area chart with axes",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-axes",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-axes.html"
+    },
+    {
+      "slug": "chart-area-default",
+      "category": "Area",
+      "description": "A simple area chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-default",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-default.html"
+    },
+    {
+      "slug": "chart-area-gradient",
+      "category": "Area",
+      "description": "An area chart with gradient fill",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-gradient",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-gradient.html"
+    },
+    {
+      "slug": "chart-area-icons",
+      "category": "Area",
+      "description": "An area chart with icons",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-icons",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-icons.html"
+    },
+    {
+      "slug": "chart-area-interactive",
+      "category": "Area",
+      "description": "An interactive area chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-interactive",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-interactive.html"
+    },
+    {
+      "slug": "chart-area-legend",
+      "category": "Area",
+      "description": "An area chart with a legend",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-legend",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-legend.html"
+    },
+    {
+      "slug": "chart-area-linear",
+      "category": "Area",
+      "description": "A linear area chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-linear",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-linear.html"
+    },
+    {
+      "slug": "chart-area-stacked",
+      "category": "Area",
+      "description": "A stacked area chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-stacked",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-stacked.html"
+    },
+    {
+      "slug": "chart-area-stacked-expand",
+      "category": "Area",
+      "description": "A stacked area chart with expand stacking",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-stacked-expand",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-stacked-expand.html"
+    },
+    {
+      "slug": "chart-area-step",
+      "category": "Area",
+      "description": "A step area chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-area-step",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-area-step.html"
+    },
+    {
+      "slug": "chart-bar-active",
+      "category": "Bar",
+      "description": "A bar chart with an active bar",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-active",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-active.html"
+    },
+    {
+      "slug": "chart-bar-default",
+      "category": "Bar",
+      "description": "A bar chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-default",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-default.html"
+    },
+    {
+      "slug": "chart-bar-horizontal",
+      "category": "Bar",
+      "description": "A horizontal bar chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-horizontal",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-horizontal.html"
+    },
+    {
+      "slug": "chart-bar-interactive",
+      "category": "Bar",
+      "description": "An interactive bar chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-interactive",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-interactive.html"
+    },
+    {
+      "slug": "chart-bar-label",
+      "category": "Bar",
+      "description": "A bar chart with a label",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-label",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-label.html"
+    },
+    {
+      "slug": "chart-bar-label-custom",
+      "category": "Bar",
+      "description": "A bar chart with a custom label",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-label-custom",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-label-custom.html"
+    },
+    {
+      "slug": "chart-bar-mixed",
+      "category": "Bar",
+      "description": "A mixed bar chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-mixed",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-mixed.html"
+    },
+    {
+      "slug": "chart-bar-multiple",
+      "category": "Bar",
+      "description": "A multiple bar chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-multiple",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-multiple.html"
+    },
+    {
+      "slug": "chart-bar-negative",
+      "category": "Bar",
+      "description": "A bar chart with negative values",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-negative",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-negative.html"
+    },
+    {
+      "slug": "chart-bar-stacked",
+      "category": "Bar",
+      "description": "A stacked bar chart with a legend",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-bar-stacked",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-bar-stacked.html"
+    },
+    {
+      "slug": "chart-line-default",
+      "category": "Line",
+      "description": "A line chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-default",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-default.html"
+    },
+    {
+      "slug": "chart-line-dots",
+      "category": "Line",
+      "description": "A line chart with dots",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-dots",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-dots.html"
+    },
+    {
+      "slug": "chart-line-dots-colors",
+      "category": "Line",
+      "description": "A line chart with dots and colors",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-dots-colors",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-dots-colors.html"
+    },
+    {
+      "slug": "chart-line-dots-custom",
+      "category": "Line",
+      "description": "A line chart with custom dots",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-dots-custom",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-dots-custom.html"
+    },
+    {
+      "slug": "chart-line-interactive",
+      "category": "Line",
+      "description": "An interactive line chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-interactive",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-interactive.html"
+    },
+    {
+      "slug": "chart-line-label",
+      "category": "Line",
+      "description": "A line chart with a label",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-label",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-label.html"
+    },
+    {
+      "slug": "chart-line-label-custom",
+      "category": "Line",
+      "description": "A line chart with a custom label",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-label-custom",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-label-custom.html"
+    },
+    {
+      "slug": "chart-line-linear",
+      "category": "Line",
+      "description": "A linear line chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-linear",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-linear.html"
+    },
+    {
+      "slug": "chart-line-multiple",
+      "category": "Line",
+      "description": "A multiple line chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-multiple",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-multiple.html"
+    },
+    {
+      "slug": "chart-line-step",
+      "category": "Line",
+      "description": "A line chart with step",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-line-step",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-line-step.html"
+    },
+    {
+      "slug": "chart-pie-donut",
+      "category": "Pie",
+      "description": "A donut chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-donut",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-donut.html"
+    },
+    {
+      "slug": "chart-pie-donut-active",
+      "category": "Pie",
+      "description": "A donut chart with an active sector",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-donut-active",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-donut-active.html"
+    },
+    {
+      "slug": "chart-pie-donut-text",
+      "category": "Pie",
+      "description": "A donut chart with text",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-donut-text",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-donut-text.html"
+    },
+    {
+      "slug": "chart-pie-interactive",
+      "category": "Pie",
+      "description": "An interactive pie chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-interactive",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-interactive.html"
+    },
+    {
+      "slug": "chart-pie-label",
+      "category": "Pie",
+      "description": "A pie chart with a label",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-label",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-label.html"
+    },
+    {
+      "slug": "chart-pie-label-custom",
+      "category": "Pie",
+      "description": "A pie chart with a custom label",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-label-custom",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-label-custom.html"
+    },
+    {
+      "slug": "chart-pie-label-list",
+      "category": "Pie",
+      "description": "A pie chart with a label list",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-label-list",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-label-list.html"
+    },
+    {
+      "slug": "chart-pie-legend",
+      "category": "Pie",
+      "description": "A pie chart with a legend",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-legend",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-legend.html"
+    },
+    {
+      "slug": "chart-pie-separator-none",
+      "category": "Pie",
+      "description": "A pie chart with no separator",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-separator-none",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-separator-none.html"
+    },
+    {
+      "slug": "chart-pie-simple",
+      "category": "Pie",
+      "description": "A simple pie chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-simple",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-simple.html"
+    },
+    {
+      "slug": "chart-pie-stacked",
+      "category": "Pie",
+      "description": "A pie chart with stacked sections",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-pie-stacked",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-pie-stacked.html"
+    },
+    {
+      "slug": "chart-radar-default",
+      "category": "Radar",
+      "description": "A radar chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-default",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-default.html"
+    },
+    {
+      "slug": "chart-radar-dots",
+      "category": "Radar",
+      "description": "A radar chart with dots",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-dots",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-dots.html"
+    },
+    {
+      "slug": "chart-radar-grid-circle",
+      "category": "Radar",
+      "description": "A radar chart with a grid and circle",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-grid-circle",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-grid-circle.html"
+    },
+    {
+      "slug": "chart-radar-grid-circle-fill",
+      "category": "Radar",
+      "description": "A radar chart with a grid and circle fill",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-grid-circle-fill",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-grid-circle-fill.html"
+    },
+    {
+      "slug": "chart-radar-grid-circle-no-lines",
+      "category": "Radar",
+      "description": "A radar chart with a grid and circle fill",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-grid-circle-no-lines",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-grid-circle-no-lines.html"
+    },
+    {
+      "slug": "chart-radar-grid-custom",
+      "category": "Radar",
+      "description": "A radar chart with a custom grid",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-grid-custom",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-grid-custom.html"
+    },
+    {
+      "slug": "chart-radar-grid-fill",
+      "category": "Radar",
+      "description": "A radar chart with a grid filled",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-grid-fill",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-grid-fill.html"
+    },
+    {
+      "slug": "chart-radar-grid-none",
+      "category": "Radar",
+      "description": "A radar chart with no grid",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-grid-none",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-grid-none.html"
+    },
+    {
+      "slug": "chart-radar-label-custom",
+      "category": "Radar",
+      "description": "A radar chart with a custom label",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-label-custom",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-label-custom.html"
+    },
+    {
+      "slug": "chart-radar-legend",
+      "category": "Radar",
+      "description": "A radar chart with a legend",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-legend",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-legend.html"
+    },
+    {
+      "slug": "chart-radar-lines-only",
+      "category": "Radar",
+      "description": "A radar chart with lines only",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-lines-only",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-lines-only.html"
+    },
+    {
+      "slug": "chart-radar-multiple",
+      "category": "Radar",
+      "description": "A radar chart with multiple data",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radar-multiple",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radar-multiple.html"
+    },
+    {
+      "slug": "chart-radial-grid",
+      "category": "Radial",
+      "description": "A radial chart with a grid",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radial-grid",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radial-grid.html"
+    },
+    {
+      "slug": "chart-radial-label",
+      "category": "Radial",
+      "description": "A radial chart with a label",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radial-label",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radial-label.html"
+    },
+    {
+      "slug": "chart-radial-shape",
+      "category": "Radial",
+      "description": "A radial chart with a custom shape",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radial-shape",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radial-shape.html"
+    },
+    {
+      "slug": "chart-radial-simple",
+      "category": "Radial",
+      "description": "A radial chart",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radial-simple",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radial-simple.html"
+    },
+    {
+      "slug": "chart-radial-stacked",
+      "category": "Radial",
+      "description": "A radial chart with stacked sections",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radial-stacked",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radial-stacked.html"
+    },
+    {
+      "slug": "chart-radial-text",
+      "category": "Radial",
+      "description": "A radial chart with text",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-radial-text",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-radial-text.html"
+    },
+    {
+      "slug": "chart-tooltip-advanced",
+      "category": "Tooltip",
+      "description": "Tooltip with custom formatter and total.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-advanced",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-advanced.html"
+    },
+    {
+      "slug": "chart-tooltip-default",
+      "category": "Tooltip",
+      "description": "Default tooltip with ChartTooltipContent.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-default",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-default.html"
+    },
+    {
+      "slug": "chart-tooltip-formatter",
+      "category": "Tooltip",
+      "description": "Tooltip with custom formatter.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-formatter",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-formatter.html"
+    },
+    {
+      "slug": "chart-tooltip-icons",
+      "category": "Tooltip",
+      "description": "Tooltip with icons.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-icons",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-icons.html"
+    },
+    {
+      "slug": "chart-tooltip-indicator-line",
+      "category": "Tooltip",
+      "description": "Tooltip with line indicator.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-indicator-line",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-indicator-line.html"
+    },
+    {
+      "slug": "chart-tooltip-indicator-none",
+      "category": "Tooltip",
+      "description": "Tooltip with no indicator.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-indicator-none",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-indicator-none.html"
+    },
+    {
+      "slug": "chart-tooltip-label-custom",
+      "category": "Tooltip",
+      "description": "Tooltip with custom label from chartConfig.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-label-custom",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-label-custom.html"
+    },
+    {
+      "slug": "chart-tooltip-label-formatter",
+      "category": "Tooltip",
+      "description": "Tooltip with label formatter.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-label-formatter",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-label-formatter.html"
+    },
+    {
+      "slug": "chart-tooltip-label-none",
+      "category": "Tooltip",
+      "description": "Tooltip with no label.",
+      "signature": "(*, data=None, title=None)",
+      "qt_type": "ChartCard",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/view/new-york-v4/chart-tooltip-label-none",
+      "example": {},
+      "collection": "Charts",
+      "page": "items/chart-tooltip-label-none.html"
+    },
+    {
+      "slug": "typeset-article",
+      "category": "Typeset",
+      "description": "A Morning at the Letterpress Museum",
+      "signature": "(*, markdown=None, html=None, size=15, leading=1.75, flow=1.25, measure=80, body_font='Inter', heading_font=None, mono_font=None)",
+      "qt_type": "Typeset",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/typeset?item=article",
+      "example": {},
+      "collection": "Typeset",
+      "page": "items/typeset-article.html"
+    },
+    {
+      "slug": "typeset-changelog",
+      "category": "Typeset",
+      "description": "Changelog",
+      "signature": "(*, markdown=None, html=None, size=15, leading=1.75, flow=1.25, measure=80, body_font='Inter', heading_font=None, mono_font=None)",
+      "qt_type": "Typeset",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/typeset?item=changelog",
+      "example": {},
+      "collection": "Typeset",
+      "page": "items/typeset-changelog.html"
+    },
+    {
+      "slug": "typeset-chat",
+      "category": "Typeset",
+      "description": "Streaming chat response",
+      "signature": "(*, markdown=None, html=None, size=15, leading=1.75, flow=1.25, measure=80, body_font='Inter', heading_font=None, mono_font=None)",
+      "qt_type": "Typeset",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/typeset?item=chat",
+      "example": {},
+      "collection": "Typeset",
+      "page": "items/typeset-chat.html"
+    },
+    {
+      "slug": "typeset-docs",
+      "category": "Typeset",
+      "description": "Building a Streaming Chatbot",
+      "signature": "(*, markdown=None, html=None, size=15, leading=1.75, flow=1.25, measure=80, body_font='Inter', heading_font=None, mono_font=None)",
+      "qt_type": "Typeset",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/typeset?item=docs",
+      "example": {},
+      "collection": "Typeset",
+      "page": "items/typeset-docs.html"
+    },
+    {
+      "slug": "typeset-notes",
+      "category": "Typeset",
+      "description": "Platform sync: week 27",
+      "signature": "(*, markdown=None, html=None, size=15, leading=1.75, flow=1.25, measure=80, body_font='Inter', heading_font=None, mono_font=None)",
+      "qt_type": "Typeset",
+      "presentation": "inline",
+      "source_url": "https://ui.shadcn.com/typeset?item=notes",
+      "example": {},
+      "collection": "Typeset",
+      "page": "items/typeset-notes.html"
+    }
+  ]
+}

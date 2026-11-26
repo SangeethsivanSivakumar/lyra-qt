@@ -6,9 +6,6 @@ from contextlib import closing
 from dataclasses import dataclass
 from pprint import pformat
 
-from PySide6.QtCore import Qt
-from PySide6.QtWidgets import QApplication, QWidget
-
 from . import (  # noqa: F401 (register factories)
     data,
     display,
@@ -17,7 +14,7 @@ from . import (  # noqa: F401 (register factories)
     navigation,
     overlays,
 )
-from .common import WIDGET_FACTORIES
+from .common import WIDGET_FACTORIES, construct
 from .theme import ASSETS
 
 COLLECTIONS = ("Components", "Blocks", "Charts", "Typeset")
@@ -91,15 +88,4 @@ def create(slug, *, parent=None, **options):
         raise KeyError(
             f"Unknown component {slug!r}. Use components() to list available names."
         )
-    if not isinstance(QApplication.instance(), QApplication):
-        raise RuntimeError("Create a QApplication before constructing widgets.")  # noqa: TRY004
-    if parent is not None and not isinstance(parent, QWidget):
-        raise TypeError("parent must be a QWidget")
-    factory = WIDGET_FACTORIES[slug]
-    widget = factory(**options)
-    if parent is not None:
-        if widget.isWindow() and widget.windowType() != Qt.WindowType.Window:
-            widget.setParent(parent, widget.windowFlags())
-        else:
-            widget.setParent(parent)
-    return widget
+    return construct(WIDGET_FACTORIES[slug], parent, options)

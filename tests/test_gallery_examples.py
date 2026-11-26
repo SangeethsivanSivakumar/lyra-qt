@@ -19,6 +19,17 @@ class GalleryExamples(unittest.TestCase):
         self.gallery.show()
         self.addCleanup(self.gallery.close)
 
+    def test_named_gallery_entry_switches_collection(self):
+        for group, slug in (
+            ("Blocks", "login-01"),
+            ("Charts", "chart-area-default"),
+            ("Typeset", "typeset-docs"),
+            ("Components", "button"),
+        ):
+            self.gallery.open_entry(slug)
+            self.assertEqual(self.gallery.collection.currentText(), group)
+            self.assertEqual(self.gallery.entry.slug, slug)
+
     def test_variant_and_copied_example_agree(self):
         g = self.gallery
         for slug, variants in VARIANTS.items():

@@ -1,6 +1,6 @@
 # Lyra Qt
 
-Build native Python desktop apps with 66 PySide6 components, 27 blocks, 68 chart examples and five Typeset readers. Open the gallery to try a widget, or copy the Python implementation into your app and edit it.
+Build native Python desktop apps with 66 PySide6 components, 27 blocks, 68 chart examples and five Typeset readers. Browse the light and dark previews, try a widget in the native gallery, and copy its editable Python source into your app. [Widget library](https://sangeethsivansivakumar.github.io/lyra-qt/) · [Installation guide](https://sangeethsivansivakumar.github.io/lyra-qt/start.html)
 
 Lyra Qt is an independent adaptation of shadcn/ui. The gallery uses its Lyra preset with light and dark themes. Each catalogue entry links to its upstream design. [shadcn/ui](https://ui.shadcn.com/docs) · [Design preset](https://ui.shadcn.com/init?preset=b3lCc2wXI) · [Credits and licences](THIRD_PARTY.md)
 
@@ -11,7 +11,7 @@ Lyra Qt is an independent adaptation of shadcn/ui. The gallery uses its Lyra pre
 Run these commands in a Python 3.10 or newer virtual environment. The release wheel installs PySide6 as a dependency.
 
 ```sh
-python -m pip install https://github.com/SangeethsivanSivakumar/lyra-qt/releases/download/v0.4.0/shadcn_qt_widgets-0.4.0-py3-none-any.whl
+python -m pip install https://github.com/SangeethsivanSivakumar/lyra-qt/releases/download/v0.5.0/shadcn_qt_widgets-0.5.0-py3-none-any.whl
 lyra-qt gallery
 ```
 
@@ -26,11 +26,17 @@ Select a collection, search by name and choose **Copy usage** for the current ex
 
 ## Add a widget to an app
 
+From your application directory, install the two entries this example uses.
+
+```sh
+lyra-qt add data-table button
+```
+
 Save this example as `app.py` and run `python app.py`. Type into the filter to find a row. **Clear filter** restores the full table.
 
 ```python
 from PySide6.QtWidgets import QApplication, QVBoxLayout, QWidget
-from shadcn_qt import apply_theme, create
+from ui import apply_theme, create
 
 app = QApplication([])
 window = QWidget()
@@ -56,25 +62,31 @@ app.exec()
 
 In an existing app, reuse its `QApplication` and layout. Pass a parent to give Qt ownership of the widget. Add inline widgets to a layout, call `.open()` on dialogs and call `.show()` on toasts.
 
-## Own the source in your project
+## Work with the source
 
-From your app directory, copy the toolkit into a new Python package.
-
-```sh
-lyra-qt init ui
-python -m ui show button
-```
-
-Change the example import to `from ui import apply_theme, create`. Commit the `ui/` directory with your app and keep PySide6 in its dependencies. The copy includes the implementations, fixtures, SQLite catalogue, theme assets and licence notices. It runs independently of the installed Lyra Qt package.
-
-The command copies all four collections together because they share widget factories, styles and assets. It requires a new destination. Future Lyra Qt releases leave your local edits intact.
-
-Use `python -m ui show button` to locate its implementation in `ui/inputs.py`. Edit the factory and restart your app to see the change. If you add a factory, use the existing `@component` decorator in a registered module. Rebuild your local catalogue to list the new entry in the gallery.
+`add` creates the local Python package `ui/`. It copies the selected entries' implementation modules, their dependencies, theme assets and licence notices. Related entries can share a module. The local registry exposes the entries you selected. The app needs PySide6 and runs independently of the Lyra Qt CLI.
 
 ```sh
-python -m ui.build_catalog
-python -m ui gallery
+lyra-qt add dropdown-menu login-01 --dry-run
+lyra-qt add dropdown-menu login-01
+lyra-qt diff button
+lyra-qt gallery dropdown-menu
 ```
+
+Use `--path local_ui` on `add` and `diff` to choose a different package name. Add entries with the release that created the package. To compare your local files with a newer release, run the newer CLI's `diff` command. It prints local changes to standard output.
+
+Use `lyra-qt show button` to find the factory in `ui/inputs.py`. Edit it and restart the app. Later additions preserve the file. Theme colours live in `ui/assets/preset.json` and the Qt stylesheets are in the same directory. Keep your local package in version control.
+
+### Copy the full gallery
+
+To maintain your own catalogue, copy all four collections into a new package. This includes the SQLite database, gallery and catalogue builder.
+
+```sh
+lyra-qt init full_ui
+python -m full_ui gallery
+```
+
+Register additional factories with the existing `@component` decorator in a registered module. Run `python -m full_ui.build_catalog` to update the local database.
 
 ### Ship the copied package
 
@@ -87,7 +99,13 @@ ui = ["assets/*", "assets/icons/*.svg", "LICENSE", "THIRD_PARTY.md"]
 
 ## Blocks, charts and readers
 
-Blocks use the same factory as individual widgets. A login block validates its fields and emits `submitted` with the form values. Connect the signal to your app's sign-in handler. A sidebar accepts a widget through its `content` argument.
+Blocks use the same factory as individual widgets. A login block validates its fields and emits `submitted` with the form values. Connect the signal to your app's sign-in handler. A sidebar accepts a widget through its `content` argument. To run the chart and reader example, add both entries to the same local package.
+
+```sh
+lyra-qt add chart-bar-multiple typeset-docs
+```
+
+In your app, add the following before the window is shown.
 
 ```python
 chart = create(
@@ -103,7 +121,7 @@ layout.addWidget(chart)
 layout.addWidget(reader)
 ```
 
-Use `lyra-qt list radar --collection Charts` to search a collection. Use `lyra-qt show chart-bar-multiple` for its arguments, sample call, implementation and upstream reference. Python apps can query the same offline catalogue.
+Use `lyra-qt list radar --collection Charts` to search a collection. Use `lyra-qt show chart-bar-multiple` for its arguments, sample call, implementation and upstream reference. The [public JSON catalogue](https://sangeethsivansivakumar.github.io/lyra-qt/catalog.json) lists each entry’s collection, Qt type, example arguments, documentation and upstream reference. Python apps can query the same catalogue offline.
 
 ```python
 from shadcn_qt import components
@@ -121,6 +139,8 @@ python -m pip install -e .
 python -m shadcn_qt.build_catalog
 python -m unittest discover -s tests
 ```
+
+To regenerate the public reference from the installed checkout, run `python scripts/build_docs.py`. Run `python scripts/render_previews.py docs/previews` after a visual change. Pass `--slug dropdown-menu` to render a single entry.
 
 For headless tests, set `QT_QPA_PLATFORM=offscreen`. For contributions, include the upstream reference for a design adaptation and an example that can be tried in the gallery.
 

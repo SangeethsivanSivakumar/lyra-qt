@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "shadcn-qt-widgets"
-version = "0.4.0"
+dynamic = ["version"]
 description = "Lyra Qt components, blocks, charts and typography for native Python desktop apps."
 requires-python = ">=3.10"
 dependencies = ["PySide6>=6.10.2,<7"]
@@ -15,12 +15,16 @@ authors = [{name = "Sangeethsivan Sivakumar"}]
 keywords = ["pyside6", "qt", "desktop", "widgets", "shadcn"]
 
 [project.urls]
+Documentation = "https://sangeethsivansivakumar.github.io/lyra-qt/"
 Repository = "https://github.com/SangeethsivanSivakumar/lyra-qt"
 Issues = "https://github.com/SangeethsivanSivakumar/lyra-qt/issues"
 
 [project.scripts]
 lyra-qt = "shadcn_qt.__main__:main"
 shadcn-qt = "shadcn_qt.__main__:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "shadcn_qt.version.__version__"}
 
 [tool.setuptools.packages.find]
 where = ["src"]

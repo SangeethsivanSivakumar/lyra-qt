@@ -5,6 +5,7 @@ import re
 from PySide6.QtCore import QEvent, QObject, QSize, Qt
 from PySide6.QtGui import QFontDatabase
 from PySide6.QtWidgets import (
+    QApplication,
     QFrame,
     QHBoxLayout,
     QLabel,
@@ -18,6 +19,20 @@ from .theme import icon
 
 FACTORIES = {}
 WIDGET_FACTORIES = {}
+
+
+def construct(factory, parent, options):
+    if not isinstance(QApplication.instance(), QApplication):
+        raise RuntimeError("Create a QApplication before constructing widgets.")  # noqa: TRY004
+    if parent is not None and not isinstance(parent, QWidget):
+        raise TypeError("parent must be a QWidget")
+    widget = factory(**options)
+    if parent is not None:
+        if widget.isWindow() and widget.windowType() != Qt.WindowType.Window:
+            widget.setParent(parent, widget.windowFlags())
+        else:
+            widget.setParent(parent)
+    return widget
 
 
 def register_factory(slug, factory):

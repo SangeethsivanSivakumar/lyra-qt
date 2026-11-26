@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login 02 | Lyra Qt</title><meta name="description" content="Sign in with a split cover layout.">
+<link rel="stylesheet" href="../library.css"><script src="../library.js" defer></script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="top"><a class="brand" href="../index.html"><span class="mark" aria-hidden="true">L</span>Lyra Qt</a>
+<nav aria-label="Main"><a href="../index.html">Library</a><a href="../start.html">Installation</a></nav>
+<a class="github" href="https://github.com/SangeethsivanSivakumar/lyra-qt">GitHub <span aria-hidden="true">↗</span></a>
+<button type="button" class="mode" hidden aria-label="Switch colour theme">Dark mode</button></div></header>
+<div class="detail-wrap"><aside><details open>
+<summary>Blocks</summary><nav aria-label="Blocks"><a href="dashboard-01.html">Dashboard 01</a><a href="login-01.html">Login 01</a><a href="login-02.html" aria-current="page">Login 02</a><a href="login-03.html">Login 03</a><a href="login-04.html">Login 04</a><a href="login-05.html">Login 05</a><a href="sidebar-01.html">Sidebar 01</a><a href="sidebar-02.html">Sidebar 02</a><a href="sidebar-03.html">Sidebar 03</a><a href="sidebar-04.html">Sidebar 04</a><a href="sidebar-05.html">Sidebar 05</a><a href="sidebar-06.html">Sidebar 06</a><a href="sidebar-07.html">Sidebar 07</a><a href="sidebar-08.html">Sidebar 08</a><a href="sidebar-09.html">Sidebar 09</a><a href="sidebar-10.html">Sidebar 10</a><a href="sidebar-11.html">Sidebar 11</a><a href="sidebar-12.html">Sidebar 12</a><a href="sidebar-13.html">Sidebar 13</a><a href="sidebar-14.html">Sidebar 14</a><a href="sidebar-15.html">Sidebar 15</a><a href="sidebar-16.html">Sidebar 16</a><a href="signup-01.html">Signup 01</a><a href="signup-02.html">Signup 02</a><a href="signup-03.html">Signup 03</a><a href="signup-04.html">Signup 04</a><a href="signup-05.html">Signup 05</a></nav></details></aside>
+<main id="main" class="detail"><div class="crumb"><a href="../index.html">Library</a> / <a href="../index.html?collection=Blocks">Blocks</a></div>
+<h1>Login 02</h1><p class="lede">Sign in with a split cover layout.</p>
+<figure class="preview"><a class="zoom" href="../previews/light/login-02.webp" aria-label="Open full-size Login 02 preview"><picture><source media="(prefers-color-scheme: dark)" srcset="../previews/dark/login-02.webp">
+<img fetchpriority="high" decoding="async" src="../previews/light/login-02.webp" alt="Login 02 rendered in PySide6"></picture></a></figure>
+<h2>Add to your app</h2><div class="code"><div class="code-head"><span>Terminal</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>lyra-qt add login-02</code></pre></div>
+<p>New to Lyra Qt? <a href="../start.html">Install the CLI</a> in your Python environment first.</p>
+<h2>Python example</h2><div class="code"><div class="code-head"><span>app.py</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>from PySide6.QtWidgets import QApplication, QVBoxLayout, QWidget
+from ui import apply_theme, create
+
+app = QApplication([])
+window = QWidget()
+window.setWindowTitle(&#x27;Login 02&#x27;)
+layout = QVBoxLayout(window)
+apply_theme(window, &quot;light&quot;)
+
+window.resize(990, 640)
+widget = create(&#x27;login-02&#x27;, parent=window)
+layout.addWidget(widget)
+window.show()
+app.exec()</code></pre></div>
+<h2>Factory arguments</h2><div class="code"><div class="code-head">AuthBlock</div><pre><code>(*, brand=&#x27;Acme Inc.&#x27;, cover=None)</code></pre></div>
+<dl><dt>Editable source</dt><dd><a href="https://github.com/SangeethsivanSivakumar/lyra-qt/blob/v0.5.0/src/shadcn_qt/auth_blocks.py#L45">ui/auth_blocks.py · AuthBlock</a></dd>
+<dt>Design reference</dt><dd><a href="https://ui.shadcn.com/view/new-york-v4/login-02">shadcn/ui ↗</a></dd></dl>
+<h2>Try in the native gallery</h2><div class="code"><div class="code-head"><span>Terminal</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>lyra-qt gallery login-02</code></pre></div></main></div>
+<footer><span>Lyra Qt</span><span>Native Python adaptation of <a href="https://ui.shadcn.com/">shadcn/ui</a></span>
+<a href="https://github.com/SangeethsivanSivakumar/lyra-qt/blob/v0.5.0/THIRD_PARTY.md">Credits and licences</a></footer>
+</body></html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Installation | Lyra Qt</title><meta name="description" content="Install the CLI, copy a widget and run a native Python application.">
+<link rel="stylesheet" href="library.css"><script src="library.js" defer></script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="top"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">L</span>Lyra Qt</a>
+<nav aria-label="Main"><a href="index.html">Library</a><a href="start.html">Installation</a></nav>
+<a class="github" href="https://github.com/SangeethsivanSivakumar/lyra-qt">GitHub <span aria-hidden="true">↗</span></a>
+<button type="button" class="mode" hidden aria-label="Switch colour theme">Dark mode</button></div></header>
+<main id="main" class="guide"><div class="crumb"><a href="index.html">Library</a> / Installation</div>
+<h1>Installation</h1><p class="lede">Add an editable Qt widget to a Python 3.10 or newer application.</p>
+<h2>Install the CLI</h2><p>Activate your virtual environment and install the release wheel. Pip also installs PySide6.</p>
+<div class="code"><div class="code-head"><span>Terminal</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>python -m pip install https://github.com/SangeethsivanSivakumar/lyra-qt/releases/download/v0.5.0/shadcn_qt_widgets-0.5.0-py3-none-any.whl</code></pre></div>
+<h2>Add a widget</h2><p>Run this in your app directory. The command creates an importable <code>ui/</code> folder with the widget, shared Python modules, theme assets and licences.</p>
+<div class="code"><div class="code-head"><span>Terminal</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>lyra-qt add button</code></pre></div>
+<h2>Run your app</h2><p>Save this file beside <code>ui/</code> and run <code>python app.py</code>.</p>
+<div class="code"><div class="code-head"><span>app.py</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>from PySide6.QtWidgets import QApplication, QVBoxLayout, QWidget
+from ui import apply_theme, create
+
+app = QApplication([])
+window = QWidget()
+window.setWindowTitle(&#x27;Button&#x27;)
+layout = QVBoxLayout(window)
+apply_theme(window, &quot;light&quot;)
+
+widget = create(&#x27;button&#x27;, text=&#x27;Save&#x27;, variant=&#x27;default&#x27;, parent=window)
+layout.addWidget(widget)
+window.show()
+app.exec()</code></pre></div>
+<h2>Customise it</h2><p>Edit <code>ui/inputs.py</code> to change the button. Adjust the light and dark colour tokens in <code>ui/assets/preset.json</code>, or edit the Qt stylesheets in the same folder. Restart your app to load your changes.</p>
+<p>Add more entries to the same package. The installer keeps your edits to shared files. Use <code>diff</code> to compare your source with the CLI's bundled copy.</p>
+<div class="code"><div class="code-head"><span>Terminal</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>lyra-qt add dropdown-menu login-01 --dry-run
+lyra-qt add dropdown-menu login-01
+lyra-qt diff button</code></pre></div>
+<p>Commit <code>ui/</code> with your app and include PySide6 in its dependencies.
+<a href="https://github.com/SangeethsivanSivakumar/lyra-qt/blob/v0.5.0/README.md#ship-the-copied-package">Package the assets and licences</a> when building your app's wheel.</p>
+<a class="button" href="index.html">Browse the library →</a></main>
+<footer><span>Lyra Qt</span><span>Native Python adaptation of <a href="https://ui.shadcn.com/">shadcn/ui</a></span>
+<a href="https://github.com/SangeethsivanSivakumar/lyra-qt/blob/v0.5.0/THIRD_PARTY.md">Credits and licences</a></footer>
+</body></html>
