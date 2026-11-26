@@ -434,6 +434,7 @@ class MonthCalendar(QCalendarWidget):
         self.layout().setAlignment(self._grid, Qt.AlignmentFlag.AlignHCenter)
         self.layout().setAlignment(self._navigation, Qt.AlignmentFlag.AlignHCenter)
         for header in (self._grid.horizontalHeader(), self._grid.verticalHeader()):
+            header.setMinimumSectionSize(28)
             header.sectionCountChanged.connect(self._size_grid)
         self._size_grid()
         for day in (Qt.DayOfWeek.Saturday, Qt.DayOfWeek.Sunday):

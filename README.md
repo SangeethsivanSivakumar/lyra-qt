@@ -142,7 +142,7 @@ python -m unittest discover -s tests
 
 To regenerate the public reference from the installed checkout, run `python scripts/build_docs.py`. Run `python scripts/render_previews.py docs/previews` after a visual change. Pass `--slug dropdown-menu` to render a single entry.
 
-For headless tests, set `QT_QPA_PLATFORM=offscreen`. For contributions, include the upstream reference for a design adaptation and an example that can be tried in the gallery.
+For headless tests, set `QT_QPA_PLATFORM=offscreen`. On Windows, also set `QT_QPA_FONTDIR` to your Windows Fonts directory so the offscreen renderer can find a fixed-width font. Minimal Ubuntu hosts need the Qt runtime libraries listed in the [test workflow](.github/workflows/test.yml). For contributions, include the upstream reference for a design adaptation and an example that can be tried in the gallery.
 
 ## Licence
 
