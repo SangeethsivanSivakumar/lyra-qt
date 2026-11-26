@@ -1,0 +1,69 @@
+QPushButton[controlSize="xs"] { min-height: 0; padding: 0 8px; }
+QPushButton[controlSize="sm"] { min-height: 0; }
+QPushButton[joined="true"] { border-left-width: 0; }
+QFrame[surface="input-group"] { background: $field-fill; border: 1px solid $input; }
+QFrame[surface="input-group"][editing="true"] { border: 1px solid $ring; }
+QLineEdit[surface="group-editor"], QLineEdit[surface="group-editor"]:focus {
+    padding: 0; margin: 0; background: transparent; border: none; min-height: 0;
+}
+QLabel[surface="field-label"] { font-weight: 500; }
+QCheckBox, QRadioButton { spacing: 8px; min-height: 23px; }
+QTreeWidget[surface="block-tree"]::indicator, QCheckBox::indicator { width: 14px; height: 14px; border: 1px solid $input; background: $background; }
+QTreeWidget[surface="block-tree"]::indicator:checked, QCheckBox::indicator:checked { background: $primary; border-color: $primary; image: url("@check"); }
+QCheckBox::indicator:indeterminate { background: $primary; border-color: $primary; image: url("@minus"); }
+QCheckBox:disabled, QRadioButton:disabled { color: $muted-foreground; }
+QCheckBox::indicator:disabled, QRadioButton::indicator:disabled { background: $muted; border-color: $border; }
+QCheckBox::indicator:disabled:checked, QCheckBox::indicator:disabled:indeterminate {
+    background: $muted-foreground; border-color: $muted-foreground;
+}
+QRadioButton::indicator:disabled:checked { border-color: $muted-foreground; background: $muted; }
+QCheckBox::indicator:focus { border-color: $ring; }
+QRadioButton::indicator { width: 14px; height: 14px; border-radius: 7px; border: 1px solid $input; background: $background; }
+QRadioButton::indicator:checked { width: 8px; height: 8px; border: 4px solid $primary; background: $primary-foreground; }
+QRadioButton::indicator:focus { border-color: $ring; }
+QSlider[surface="slider"]::groove:horizontal { height: 4px; background: $muted; }
+QSlider[surface="slider"]::sub-page:horizontal { background: $primary; }
+QSlider[surface="slider"]::handle:horizontal {
+    width: 10px; height: 10px; margin: -4px 0; border: 1px solid $ring;
+    background: white;
+}
+QSlider[surface="slider"]::handle:horizontal:focus { border: 2px solid $ring; }
+QCalendarWidget { border: none; padding: 4px; }
+QCalendarWidget QWidget#qt_calendar_navigationbar { background: $background; }
+QCalendarWidget QToolButton {
+    color: $foreground; background: transparent; border: none; padding: 0 6px;
+    min-height: 28px; font-weight: 500;
+}
+QCalendarWidget QToolButton:hover { background: $muted; }
+QCalendarWidget QToolButton::menu-indicator { image: none; }
+QCalendarWidget QTableView#qt_calendar_calendarview { border: 1px solid transparent; font-size: 12px; padding: 0; }
+QTableView[surface="register-table"] { font-size: 12px; padding: 0; border: 1px solid transparent; background: $background; }
+QTableView[surface="register-table"]::item {
+    border: none; border-bottom: 1px solid $border; padding: 0 8px;
+}
+QTableView[surface="register-table"]::item:hover { background: $muted; }
+QTableView[surface="register-table"]::item:selected { background: $muted; color: $foreground; }
+QTableView[surface="register-table"] QHeaderView::section {
+    background: $background; color: $foreground; padding: 0 8px;
+    border: none; border-bottom: 1px solid $border; font-size: 12px; font-weight: 500;
+}
+QLabel[surface="table-summary"] { color: $muted-foreground; font-size: 12px; }
+QFrame[surface="questionnaire"] { border: 1px solid $border; background: $card; }
+
+QPushButton[surface="toggle"] { background: transparent; border: 1px solid transparent; }
+QPushButton[surface="toggle"][variant="outline"] { border-color: $input; }
+QPushButton[surface="toggle"]:checked, QPushButton[surface="toggle"]:hover { background: $muted; }
+QPushButton[surface="toggle"]:focus { border-color: $ring; }
+QPushButton[surface="toggle"]:disabled { color: $muted-foreground; }
+QAbstractButton[surface="answer-row"] {
+    border: 1px solid $input; padding: 10px 12px; spacing: 10px; font-size: 12px;
+    background: transparent;
+}
+QAbstractButton[surface="answer-row"]:hover, QAbstractButton[surface="answer-row"]:checked {
+    background: $muted;
+}
+QAbstractButton[surface="answer-row"]:checked { border-color: $ring; }
+QAbstractButton[surface="answer-row"]:focus { border: 1px solid $foreground; }
+QRadioButton[surface="answer-row"]::indicator { border-radius: 0; }
+
+QTableView[surface="register-table"]:focus, QCalendarWidget QTableView#qt_calendar_calendarview:focus { border-color: $ring; }

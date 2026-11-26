@@ -1,0 +1,62 @@
+QWidget {
+    font-family: Inter; font-size: 13px; color: $foreground;
+    selection-background-color: $accent; selection-color: $accent-foreground;
+}
+QChartView, QMainWindow, QTabWidget::pane, QCalendarWidget { background: $background; }
+QDialog, QMenu { background: $popover; color: $popover-foreground; }
+QFrame[surface="card"], QFrame[surface="bubble"], QFrame[surface="code"] {
+    background: $card; border: 1px solid $border;
+}
+QWidget[surface="sidebar"] { background: $sidebar; }
+QLabel[surface="title"] { font-size: 14px; font-weight: 600; }
+QLabel[surface="muted"] { color: $muted-foreground; }
+QFrame[surface="separator"], QFrame[surface="skeleton"] { background: $border; }
+
+QPushButton, QToolButton {
+    background: $background; color: $foreground; border: 1px solid $border;
+    padding: 0 10px; min-height: 30px; font-size: 12px; font-weight: 500;
+}
+QToolButton { padding: 0 6px; }
+QPushButton:hover, QToolButton:hover { background: $muted; }
+QPushButton[surface="primary"] { background: $primary; color: $primary-foreground; border: 1px solid transparent; }
+QPushButton[surface="primary"]:hover { background: $primary-hover; }
+QPushButton[surface="secondary"] { border-color: transparent; background: $secondary; color: $secondary-foreground; }
+QPushButton[surface="ghost"], QPushButton[surface="link"] { background: transparent; border-color: transparent; }
+QPushButton[surface="ghost"]:hover { background: $muted; }
+QPushButton[surface="link"] { color: $primary; }
+QPushButton[surface="link"]:hover { text-decoration: underline; }
+QPushButton[surface="destructive"] { background: $destructive-tint; color: $destructive; border-color: transparent; }
+QPushButton[surface="destructive"]:hover { background: $destructive-hover; }
+QPushButton:checked, QToolButton:checked { background: $muted; }
+QLineEdit, QComboBox, QDateEdit, QTextEdit, QPlainTextEdit {
+    background: $field-fill; color: $foreground; border: 1px solid $input;
+    padding: 5px 9px; font-size: 13px;
+}
+QLineEdit, QComboBox, QDateEdit { min-height: 20px; }
+QComboBox { combobox-popup: 0; }
+QComboBox, QDateEdit { padding-right: 24px; }
+QComboBox::drop-down, QDateEdit::drop-down { width: 24px; border: 0; background: transparent; }
+QComboBox::down-arrow, QDateEdit::down-arrow { image: url("@caret"); width: 12px; height: 12px; }
+QListView, QTreeView, QTableView {
+    border: 1px solid $border; background: $background; outline: 0;
+    selection-background-color: $accent; selection-color: $accent-foreground;
+}
+QComboBox QAbstractItemView { outline: none; background: $popover; padding: 4px; }
+QComboBox QAbstractItemView::item { min-height: 26px; }
+QMenu { border: 1px solid $border; padding: 4px; }
+QMenu::item { padding: 7px 24px 7px 10px; font-size: 12px; }
+QMenu::item:selected, QMenuBar::item:selected { background: $accent; color: $accent-foreground; }
+QMenu::separator { height: 1px; background: $border; margin: 4px 0; }
+QLineEdit:focus, QPlainTextEdit:focus, QComboBox:focus, QDateEdit:focus,
+QPushButton:focus, QToolButton:focus { border: 1px solid $ring; }
+QPushButton:disabled, QToolButton:disabled, QLineEdit:disabled { color: $muted-foreground; background: $muted; }
+QHeaderView::section { background: $background; color: $muted-foreground; padding: 6px 8px; border: none; }
+QProgressBar[surface="progress"] { border: none; background: $muted; min-height: 4px; max-height: 4px; }
+QProgressBar::chunk, QSlider::sub-page:horizontal { background: $primary; }
+QToolTip { background: $foreground; color: $background; border: 1px solid $foreground; padding: 4px 7px; }
+QScrollBar:vertical { width: 8px; margin: 0; background: transparent; }
+QScrollBar::handle:vertical { border: 2px solid transparent; border-radius: 3px; background: $ring; min-height: 24px; }
+QScrollBar:horizontal { height: 8px; margin: 0; background: transparent; }
+QScrollBar::handle:horizontal { border: 2px solid transparent; border-radius: 3px; background: $ring; min-width: 24px; }
+QScrollBar::add-line, QScrollBar::sub-line { height: 0; width: 0; }
+QScrollBar::add-page, QScrollBar::sub-page { background: transparent; }

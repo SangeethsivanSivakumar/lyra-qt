@@ -1,0 +1,49 @@
+QFrame[surface="rail"] { background: $sidebar; border-right: 1px solid $border; }
+QLabel[surface="brand-icon"] { background: $primary; }
+QLabel[surface="brand-title"] { font-size: 22px; font-weight: 700; }
+QLabel[surface="rail-caption"], QLabel[surface="example-caption"] { color: $muted-foreground; font-size: 12px; }
+QFrame[surface="toolbar"] { background: $background; border-bottom: 1px solid $border; }
+QLabel[surface="crumb"] { color: $muted-foreground; font-size: 12px; }
+QFrame[surface="gallery-page"] { background: $background; }
+QLabel[surface="page-title"] { font-size: 34px; font-weight: 650; }
+QLabel[surface="page-description"] { color: $muted-foreground; font-size: 13px; }
+QPushButton[surface="rail-home"] { text-align: left; padding-left: 8px; border: none; background: transparent; }
+QPushButton[surface="rail-home"]:hover, QPushButton[surface="rail-home"]:focus { background: $muted; }
+QListWidget[surface="gallery-list"] { background: transparent; border: none; padding: 0; }
+QListWidget[surface="gallery-list"]::item { padding-left: 8px; color: $foreground; }
+QListWidget[surface="gallery-list"]::item:hover { background: $muted; }
+QListWidget[surface="gallery-list"]::item:selected { background: $secondary; color: $foreground; border-left: 2px solid $primary; }
+QFrame[surface="overview-card"], QFrame[surface="source-top"], QFrame[surface="preview-top"] {
+    border: 1px solid $border; background: $card;
+}
+QFrame[surface="preview-top"], QFrame[surface="source-top"] { border-bottom: none; }
+QFrame[surface="preview-canvas"] { border: 1px solid $border; background: $sidebar; }
+QLabel[surface="example-title"] { font-weight: 600; font-size: 16px; }
+QLabel[surface="section-title"] { font-weight: 600; font-size: 13px; }
+QPushButton[surface="open-example"] { background: transparent; border: 1px solid $border; font-size: 11px; padding: 0 8px; min-height: 23px; }
+QPushButton[surface="open-example"]:hover { background: $muted; }
+QPlainTextEdit[surface="snippet"] { background: $sidebar; font-family: Menlo, Consolas, monospace; font-size: 12px; padding: 12px; }
+
+QLabel[surface="metric"] { font-size: 30px; font-weight: 600; }
+QToolButton[surface="example-link"] { min-height: 22px; min-width: 22px; padding: 0; background: transparent; border: none; }
+QToolButton[surface="example-link"]:hover { background: $muted; }
+
+QFrame[surface="example-card"], QFrame[surface="auth-card"], QTextBrowser[surface="typeset"] {
+    background: $card; color: $foreground; border: 1px solid $border;
+}
+QFrame[surface="auth-background"], QFrame[surface="block-placeholder"] { background: $muted; }
+QScrollArea[surface="auth-scroll"], QScrollArea[surface="auth-scroll"] > QWidget > QWidget { background: transparent; border: none; }
+QFrame[surface="block-rail"] { background: $sidebar; border: 1px solid $border; }
+QFrame[surface="block-toolbar"] { border-bottom: 1px solid $border; background: $background; }
+QTreeWidget[surface="block-tree"] { border: none; background: transparent; font-size: 12px; }
+QTreeWidget[surface="block-tree"]::item { height: 26px; }
+QTreeWidget[surface="block-tree"]::item:selected { background: $muted; color: $foreground; }
+QLabel[surface="block-heading"], QLabel[surface="block-metric"] { font-size: 20px; font-weight: 650; }
+QLabel[surface="auth-brand"] { font-size: 13px; font-weight: 600; }
+QLabel[surface="form-error"] { color: $destructive; }
+QLabel[surface="chart-legend"] { font-size: 11px; }
+QLabel[surface="chart-tooltip"] { background: $popover; color: $popover-foreground; border: 1px solid $border; padding: 6px; font-size: 11px; }
+
+QFrame[surface="dashboard-body"] { background: $background; color: $foreground; }
+
+QPushButton[surface="link"][authLink="true"] { color: $foreground; text-decoration: underline; }

@@ -1,0 +1,43 @@
+QFrame[surface="display-card"], QFrame[surface="display-code"],
+QFrame[surface="alert-box"], QFrame[surface="attachment-box"] {
+    background: $card; border: 1px solid $border; border-radius: 0;
+}
+QFrame[surface="empty-box"] { background: transparent; border: 1px dashed $border; }
+QFrame[surface="display-rule"] { background: $border; border: none; }
+QLabel[surface="display-label"], QLabel[surface="card-heading"],
+QLabel[surface="bubble-text"], QLabel[surface="display-body"] { color: $foreground; background: transparent; border: none; font-size: 12px; }
+QLabel[surface="display-label"] { font-weight: 600; }
+QLabel[surface="card-heading"] { font-size: 14px; font-weight: 600; }
+QLabel[surface="display-description"], QLabel[surface="message-meta"] {
+    color: $muted-foreground; font-size: 12px; background: transparent; border: none;
+}
+QLabel[surface="message-meta"] { font-size: 11px; font-weight: 500; }
+QLabel[surface="type-heading"] { font-size: 28px; font-weight: 650; }
+QLabel[surface="type-subheading"] { font-size: 20px; font-weight: 600; }
+QLabel[surface="type-lead"] { font-size: 16px; color: $muted-foreground; }
+QLabel[surface="type-body"] { font-size: 13px; }
+QLabel[surface="type-muted"] { font-size: 13px; color: $muted-foreground; }
+QLabel[surface="type-small"] { font-size: 12px; font-weight: 500; }
+QLabel[surface="status-badge"] {
+    padding: 0 8px; font-size: 12px; font-weight: 600; border: 1px solid transparent;
+}
+QLabel[surface="status-badge"][variant="default"], QFrame[surface="chat-bubble"][variant="default"] { background: $primary; color: $primary-foreground; }
+QLabel[surface="status-badge"][variant="secondary"], QFrame[surface="chat-bubble"][variant="secondary"] { background: $secondary; color: $secondary-foreground; }
+QLabel[surface="status-badge"][variant="outline"], QFrame[surface="chat-bubble"][variant="outline"], QFrame[surface="display-item"][variant="outline"] { background: transparent; border: 1px solid $border; }
+QLabel[surface="status-badge"][variant="destructive"] { background: $destructive-tint; color: $destructive; border: 1px solid transparent; }
+QLabel[surface="status-badge"][variant="link"] { color: $primary; }
+QLabel[surface="key-cap"] {
+    background: $muted; color: $muted-foreground; padding: 0 5px; font-weight: 500; font-size: 12px;
+}
+QLabel[surface="profile-avatar"] { background: $muted; color: $muted-foreground; font-size: 12px; font-weight: 600; padding: 0; border: 0; }
+QLabel[surface="empty-icon"], QToolButton[surface="attachment-icon"] { background: $muted; color: $foreground; border: none; padding: 0; }
+QFrame[surface="alert-box"][variant="destructive"] QLabel { color: $destructive; }
+QToolButton[surface="attachment-icon"]:hover { border: 1px solid $ring; }
+QToolButton[surface="attachment-icon"]:focus, QToolButton[surface="code-copy"]:focus { border: 1px solid $ring; }
+QFrame[surface="display-item"][variant="muted"], QFrame[surface="chat-bubble"][variant="muted"] { background: $muted; }
+QFrame[surface="chat-bubble"][variant="default"] QLabel[surface="bubble-text"] { color: $primary-foreground; }
+QFrame[surface="chat-bubble"][variant="secondary"] QLabel[surface="bubble-text"] { color: $secondary-foreground; }
+QFrame[surface="loading-placeholder"] { background: transparent; color: $muted; }
+QPlainTextEdit[surface="code-text"] { font-size: 12px; color: $foreground; background: $card; border: none; padding: 8px; }
+QToolButton[surface="code-copy"] { border: 1px solid transparent; background: transparent; padding: 0; }
+QToolButton[surface="code-copy"]:hover { background: $muted; }
