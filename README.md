@@ -76,6 +76,15 @@ python -m ui.build_catalog
 python -m ui gallery
 ```
 
+### Ship the copied package
+
+If you build your application with setuptools, include the catalogue, theme assets and notices in its wheel. Add this table to the application's `pyproject.toml`. Replace `ui` with your copied package's import name. Other packagers also need these files.
+
+```toml
+[tool.setuptools.package-data]
+ui = ["assets/*", "assets/icons/*.svg", "LICENSE", "THIRD_PARTY.md"]
+```
+
 ## Blocks, charts and readers
 
 Blocks use the same factory as individual widgets. A login block validates its fields and emits `submitted` with the form values. Connect the signal to your app's sign-in handler. A sidebar accepts a widget through its `content` argument.
